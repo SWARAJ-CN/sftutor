@@ -1,0 +1,25 @@
+{
+  "name": "devjourney-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DevJourney LMS REST API - auth, folders, YouTube lessons, watch progress and unlock logic",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed.js",
+    "admin:reset": "node src/ensureAdmin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "cors": "2.8.6",
+    "dotenv": "16.6.1",
+    "express": "4.22.3",
+    "jsonwebtoken": "9.0.3",
+    "mongoose": "8.24.7"
+  }
+}

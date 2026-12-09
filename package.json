@@ -1,0 +1,17 @@
+{
+  "name": "devjourney-lms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DevJourney LMS — student app, admin panel and REST API",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client && npm install --prefix admin",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev:admin": "npm --prefix admin run dev",
+    "build": "npm --prefix client run build && npm --prefix admin run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "seed:force": "npm --prefix server run seed -- --force",
+    "admin:reset": "npm --prefix server run admin:reset"
+  }
+}
